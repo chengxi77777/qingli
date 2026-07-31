@@ -1,0 +1,90 @@
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* 顶部栏 */
+.top-bar {
+  height: 56px;
+  background: #fff;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  letter-spacing: 2px;
+}
+
+.user-entry {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #666;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.15s;
+}
+
+.user-entry:hover {
+  background: #f5f5f5;
+}
+
+/* 主体 */
+.layout-body {
+  display: flex;
+  flex: 1;
+}
+
+/* 侧边栏 */
+.sidebar {
+  width: 200px;
+  background: #fff;
+  border-right: 1px solid #f0f0f0;
+  padding: 16px 0;
+  flex-shrink: 0;
+  position: sticky;
+  top: 56px;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 24px;
+  color: #888;
+  font-size: 14px;
+  transition: all 0.15s;
+  margin: 2px 8px;
+  border-radius: 8px;
+}
+
+.sidebar-item:hover {
+  color: #333;
+  background: #f7f8fa;
+}
+
+.sidebar-item.active {
+  color: #333;
+  background: #f0f0f0;
+  font-weight: 500;
+}
+
+/* 内容区 */
+.content {
+  flex: 1;
+  padding: 24px 32px;
+  min-height: calc(100vh - 56px);
+}

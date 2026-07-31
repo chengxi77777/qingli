@@ -1,0 +1,10 @@
+rootProject.name = 'qingli-server'
+
+include 'qingli-common'
+include 'qingli-user'
+include 'qingli-content'
+include 'qingli-social'
+include 'qingli-trade'
+include 'qingli-campus'
+include 'qingli-notification'
+include 'qingli-app'

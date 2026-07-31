@@ -1,0 +1,108 @@
+.profile {
+  padding: 24px 20px;
+}
+
+.not-logged {
+  text-align: center;
+  padding-top: 72px;
+}
+
+.avatar-placeholder {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  color: #bbb;
+}
+
+.not-logged h2 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #333;
+}
+
+.not-logged p {
+  color: #aaa;
+  margin: 6px 0 24px;
+  font-size: 13px;
+}
+
+.not-logged .login-btn {
+  padding: 10px 48px;
+  background: #333;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.user-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #f0f0f0;
+}
+
+.nickname {
+  font-size: 17px;
+  font-weight: 500;
+  color: #333;
+}
+
+.bio {
+  font-size: 13px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.info-section {
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+  border-radius: 10px;
+  padding: 4px 16px;
+  margin-top: 16px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  font-size: 14px;
+  color: #666;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-item span:last-child {
+  color: #333;
+}
+
+.logout-btn {
+  display: block;
+  width: 100%;
+  margin-top: 36px;
+  padding: 12px;
+  background: #fafafa;
+  border: 1px solid #eee;
+  color: #e55;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.logout-btn:active {
+  background: #f5f5f5;
+}

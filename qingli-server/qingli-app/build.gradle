@@ -1,0 +1,21 @@
+plugins {
+    id 'org.springframework.boot'
+}
+
+bootRun {
+    jvmArgs = ['-Dfile.encoding=UTF-8', '-Dsun.stdout.encoding=UTF-8', '-Dsun.stderr.encoding=UTF-8']
+}
+
+dependencies {
+    implementation project(':qingli-common')
+    implementation project(':qingli-user')
+    implementation project(':qingli-content')
+    implementation project(':qingli-social')
+    implementation project(':qingli-trade')
+    implementation project(':qingli-campus')
+    implementation project(':qingli-notification')
+
+    runtimeOnly 'com.mysql:mysql-connector-j'
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+    implementation 'org.springframework.boot:spring-boot-starter-websocket'
+}

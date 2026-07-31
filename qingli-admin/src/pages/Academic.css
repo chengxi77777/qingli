@@ -1,0 +1,216 @@
+.academic-page h2 {
+  font-size: 17px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.academic-section {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.section-header h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+}
+
+.add-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.add-input {
+  height: 34px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 0 10px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+  width: 160px;
+}
+
+.add-input:focus {
+  border-color: #333;
+}
+
+.add-select {
+  height: 34px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 0 10px;
+  font-size: 13px;
+  outline: none;
+  background: #fff;
+  cursor: pointer;
+  min-width: 120px;
+}
+
+.add-select:focus {
+  border-color: #333;
+}
+
+.add-btn {
+  height: 34px;
+  padding: 0 14px;
+  background: #1e1e2d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  white-space: nowrap;
+}
+
+.add-btn:hover {
+  opacity: 0.9;
+}
+
+.add-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.item-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.item-tag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  background: #f7f7f8;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #333;
+}
+
+.item-tag .tag-delete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border: none;
+  background: transparent;
+  color: #bbb;
+  cursor: pointer;
+  border-radius: 50%;
+  padding: 0;
+  transition: all 0.15s;
+}
+
+.item-tag .tag-delete:hover {
+  background: #eee;
+  color: #e53935;
+}
+
+.class-filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.class-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.class-table th {
+  text-align: left;
+  padding: 8px 12px;
+  color: #999;
+  font-weight: 400;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.class-table td {
+  padding: 8px 12px;
+  color: #333;
+  border-bottom: 1px solid #f8f8f8;
+}
+
+.class-table .delete-btn {
+  border: none;
+  background: transparent;
+  color: #bbb;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  transition: all 0.15s;
+}
+
+.class-table .delete-btn:hover {
+  color: #e53935;
+  background: #fef0f0;
+}
+
+.empty-tip {
+  text-align: center;
+  padding: 24px;
+  color: #ccc;
+  font-size: 13px;
+}
+
+.import-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 34px;
+  padding: 0 12px;
+  background: #fff;
+  color: #333;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.import-btn:hover {
+  border-color: #333;
+}
+
+.import-hint {
+  font-size: 11px;
+  color: #bbb;
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px solid #f8f8f8;
+}
+
+.import-msg {
+  background: #f6f6f7;
+  border: 1px solid #e8e8e8;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 16px;
+}
